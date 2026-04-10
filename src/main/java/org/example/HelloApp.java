@@ -1,14 +1,11 @@
 package org.example;
-
 public class HelloApp {
     public static void main(String[] args) {
-        // Check if an argument was actually provided
+        String name = "World";
         if (args.length > 0) {
-            String name = args[0];
-            System.out.println("Hello, " + name + "!");
-        } else {
-            // Provide a fallback or usage instruction
-            System.out.println("Hello, Guest! (Tip: Pass a name as an argument next time)");
+            name = args[0]; // Use the provided name
+
         }
+        System.out.println("Hello, " + name + "!");
     }
 }
